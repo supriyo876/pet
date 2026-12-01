@@ -112,7 +112,7 @@ class CreatePostActivity : AppCompatActivity() {
         uploadImage()
     }
 
-    pprivate fun uploadImage() {
+    private fun uploadImage() {
 
         val uri = imageUri ?: return
 
